@@ -1,2 +1,2 @@
 # GeometryZone is 🟧⬛UNDER CONSTRUCTION⬛🟧
-Happy Holidays Guys!
+Have a happy Hanukkah, a merry Christmas, a happy kwanza, etc.
